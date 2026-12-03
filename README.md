@@ -1,21 +1,20 @@
-# Store App
+# Rails E-Commerce Store
 
-A Ruby on Rails learning project that models a small online shop, from browsing products to placing an order.
+A Ruby on Rails storefront project that demonstrates a typical shopping flow: discover products, manage a cart, and place orders.
 
 ## Features
 
 - Browse products and filter by category or price range
 - Search the product catalog
-- Register and sign in with Devise
-- Add products to a cart and create orders
-- Like products and view liked items
+- Create an account and sign in with Devise
+- Add products to a cart and place orders
+- Save favorite products and view liked items
 
-## Built with
+## Tech stack
 
-- Ruby 3.4.1
-- Ruby on Rails 8.0
+- Ruby 3.4.1 and Rails 8.0
 - SQLite
-- Devise authentication
+- Devise for authentication
 - Bootstrap 5, Sass, and Hotwire
 
 ## Run locally
@@ -23,22 +22,15 @@ A Ruby on Rails learning project that models a small online shop, from browsing 
 Prerequisites: Ruby 3.4.1 and Bundler.
 
 ```sh
-git clone https://github.com/Sreerajsubrahmanyan/Project_Store_App.git
-cd Project_Store_App
+git clone https://github.com/Sreerajsubrahmanyan/rails-ecommerce-store.git
+cd rails-ecommerce-store
 bin/setup --skip-server
 bin/rails db:seed
 bin/dev
 ```
 
-Open <http://localhost:3000>. The setup script installs dependencies and prepares the SQLite database. The seed task adds or updates the sample products and can be run more than once without deleting other products.
+Open [http://localhost:3000](http://localhost:3000). The setup script installs dependencies and prepares the SQLite database. The seed command loads the sample catalog and can be run again to refresh the sample products.
 
-Run the tests with:
+## Project scope
 
-```sh
-bin/rails test
-```
-
-## Learning notes
-
-This project explores authentication, associations, filtering, carts, likes, and order creation in Rails. It is a learning project rather than a production commerce service. Product image URLs in the sample catalog depend on third-party hosts.
-
+This is a learning project exploring Rails authentication, associations, product filtering, carts, favorites, and order creation. It is intended as a portfolio and learning example, not as a production commerce service.
