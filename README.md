@@ -1,10 +1,44 @@
-Store App
+# Store App
 
- A simple e-commerce platform built with Ruby on Rails, allowing users to browse products, filter by category and price, and manage their shopping cart. Users can sign up, log in, like products, and place orders. The app supports Turbo for seamless updates and Devise for authentication.
-🔹 Key Features
+A Ruby on Rails learning project that models a small online shop, from browsing products to placing an order.
 
-    User Authentication (Sign up, Log in, Logout)
-    Product Listings with categories and search filters
-    Like/Unlike Products and view liked items
-    Shopping Cart to add and remove products
-    Order Management to track purchases   
+## Features
+
+- Browse products and filter by category or price range
+- Search the product catalog
+- Register and sign in with Devise
+- Add products to a cart and create orders
+- Like products and view liked items
+
+## Built with
+
+- Ruby 3.4.1
+- Ruby on Rails 8.0
+- SQLite
+- Devise authentication
+- Bootstrap 5, Sass, and Hotwire
+
+## Run locally
+
+Prerequisites: Ruby 3.4.1 and Bundler.
+
+```sh
+git clone https://github.com/Sreerajsubrahmanyan/Project_Store_App.git
+cd Project_Store_App
+bin/setup --skip-server
+bin/rails db:seed
+bin/dev
+```
+
+Open <http://localhost:3000>. The setup script installs dependencies and prepares the SQLite database. The seed task adds or updates the sample products and can be run more than once without deleting other products.
+
+Run the tests with:
+
+```sh
+bin/rails test
+```
+
+## Learning notes
+
+This project explores authentication, associations, filtering, carts, likes, and order creation in Rails. It is a learning project rather than a production commerce service. Product image URLs in the sample catalog depend on third-party hosts.
+
